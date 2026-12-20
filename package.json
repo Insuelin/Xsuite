@@ -2,6 +2,7 @@
   "name": "xsuite",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "description": "X 账号管理套件 — 本地快照、筛选、人工审批、限速执行",
   "engines": {
